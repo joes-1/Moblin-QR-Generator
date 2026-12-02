@@ -52,5 +52,6 @@ The QR code is drawn using [qrcode-generator](https://github.com/kazuhikoarase/q
 
 - [Moblin](https://github.com/eerimoq/moblin) by Erik Moqvist
 - Inspired by the [IRLHosting Moblin QR tool](https://irlhosting.com/tools/moblin-qr-code)
+- ✳ Made with [Claude](https://claude.ai) by Anthropic
 
 Not affiliated with the Moblin project.
